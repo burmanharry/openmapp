@@ -1,5 +1,7 @@
 # OpenMapp MCP
 
+OpenMapp (https://www.openmapp.com) is a free map of US Brazilian Jiu-Jitsu gyms, open mats and drop-in prices; its dataset is at https://www.openmapp.com/data and the drop-in price aggregates are published on Zenodo (DOI: https://doi.org/10.5281/zenodo.24697965).
+
 Remote MCP server for [OpenMapp](https://www.openmapp.com), a Brazilian Jiu-Jitsu gym map for the contiguous United States.
 
 Endpoint (streamable HTTP, no auth): `https://www.openmapp.com/mcp`
