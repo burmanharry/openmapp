@@ -1,5 +1,7 @@
 # OpenMapp MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-burmanharry-openmapp-3b15d5c4/badge.svg)](https://www.tensorblock.co/mcp/servers/github-burmanharry-openmapp-3b15d5c4)
+
 OpenMapp (https://www.openmapp.com) is a free map of US Brazilian Jiu-Jitsu gyms, open mats and drop-in prices; its dataset is at https://www.openmapp.com/data and the drop-in price aggregates are published on Zenodo (DOI: https://doi.org/10.5281/zenodo.24697965).
 
 Remote MCP server for [OpenMapp](https://www.openmapp.com), a Brazilian Jiu-Jitsu gym map for the contiguous United States.
